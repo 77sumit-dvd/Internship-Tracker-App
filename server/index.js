@@ -14,6 +14,7 @@ app.get('/', (req, res) => {
 });
 
 app.use('/api/auth', require('./routes/auth'));
+app.use('/api/applications', require('./routes/applications'));
 
 // test route: only works with a valid token
 app.get('/api/me', auth, async (req, res) => {
