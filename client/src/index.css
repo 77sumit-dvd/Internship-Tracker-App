@@ -21,3 +21,17 @@ table { width: 100%; border-collapse: collapse; background: #fff; border-radius:
 th, td { padding: 12px; text-align: left; border-bottom: 1px solid #eef0f4; }
 th { background: #f9fafb; font-size: 13px; color: #6b7280; }
 .badge { padding: 3px 10px; border-radius: 999px; font-size: 12px; background: #e0e7ff; color: #3730a3; }
+
+
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.stat { background: #fff; padding: 14px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); text-align: center; font-size: 13px; color: #6b7280; }
+.stat b { display: block; font-size: 26px; color: #1f2937; }
+.filters { display: flex; gap: 12px; margin-bottom: 16px; }
+.filters input, .filters select { margin: 0; }
+.formcard { background: #fff; padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+.formgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+.tablewrap { overflow-x: auto; }
+td select { margin: 0; padding: 6px; width: auto; }
+.actions button { margin-right: 6px; padding: 6px 10px; font-size: 13px; }
+.empty { text-align: center; padding: 30px; color: #6b7280; }
+@media (max-width: 600px) { .formgrid { grid-template-columns: 1fr; } .filters { flex-direction: column; } }
