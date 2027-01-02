@@ -7,7 +7,7 @@ A full stack web app to track internship applications in one place: add applicat
 
 > The backend runs on a free hosting plan, so the first request after a quiet period can take about a minute while the server wakes up.
 
-![Dashboard](docs/dashboard.png)
+![Dashboard]()
 
 ## Features
 
